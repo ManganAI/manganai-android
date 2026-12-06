@@ -18,12 +18,12 @@
 
 | Property | Value |
 |---|---|
-| **Version** | `v2.0.0` (Build `206`) |
+| **Version** | `v2.0.1` (Build `207`) |
 | **Package ID** | `com.manganai.reader.direct` |
 | **Minimum Android** | Android 8.0+ (`minSdk 26`, `targetSdk 36` / Android 16 Ready) |
 | **Architectures** | `arm64-v8a`, `armeabi-v7a` |
 | **File Size** | `52.74 MB` |
-| **SHA-256** | `5a409f070e285ad77c8e685556dcb60fa0a166b6e582d1558d809c3f0947edf6` |
+| **SHA-256** | `12754a9a7aa91f9d58042877dcf0b71d699530097910e6fe44f6cf0a82438e11` |
 
 > **Verify integrity (optional):**
 > ```bash
