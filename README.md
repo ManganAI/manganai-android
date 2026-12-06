@@ -2,7 +2,7 @@
 
 **Instant On-Device Manga, Manhwa, Manhua, Webtoon & Local Archive Translator**
 
-> Translate Japanese (vertical & horizontal), Korean, Chinese, and 20+ other languages directly inside speech bubbles — powered by on-device hardware NPU OCR with **zero ads** and **zero image uploads**.
+> Translate Japanese (vertical & horizontal), Korean, Chinese, and 20+ other languages directly inside speech bubbles — powered by fast on-device text recognition with **zero ads** and **zero image uploads**.
 
 [![Latest Release](https://img.shields.io/github/v/release/ManganAI/manganai-android?style=for-the-badge&color=10B981&label=Download%20APK)](../../releases/latest)
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B%20(API%2026--36)-0F172A?style=for-the-badge&logo=android&logoColor=10B981)
@@ -12,34 +12,35 @@
 
 ## Download
 
-1. Go to [**Releases → Latest**](../../releases/latest) and download **`manganai-direct.apk`**.
+1. Go to [**Releases → Latest**](../../releases/latest) and download **`manganai-direct.apk`** (or download directly from [manganaiapp.netlify.app](https://manganaiapp.netlify.app/)).
 2. Open the downloaded `.apk` on your Android device (allow *"Install unknown apps"* for your browser/file manager if prompted).
-3. Launch **ManganAI** and start reading!
+3. Launch **ManganAI** and start reading! Future updates are delivered automatically inside the app with built-in SHA-256 and signature verification.
 
 | Property | Value |
 |---|---|
-| **Version** | `v2.0.1` (Build `207`) |
+| **Latest Version & Changelog** | See [**Releases → Latest**](../../releases/latest) *(auto-updated)* |
+| **Direct APK Link** | [`manganai-direct.apk`](../../releases/latest/download/manganai-direct.apk) |
 | **Package ID** | `com.manganai.reader.direct` |
 | **Minimum Android** | Android 8.0+ (`minSdk 26`, `targetSdk 36` / Android 16 Ready) |
 | **Architectures** | `arm64-v8a`, `armeabi-v7a` |
-| **File Size** | `52.74 MB` |
-| **SHA-256** | `12754a9a7aa91f9d58042877dcf0b71d699530097910e6fe44f6cf0a82438e11` |
+| **File Size & SHA-256** | Listed automatically on [**Releases → Latest**](../../releases/latest) & [manganaiapp.netlify.app](https://manganaiapp.netlify.app/) |
 
 > **Verify integrity (optional):**
 > ```bash
 > sha256sum manganai-direct.apk
 > ```
-> Make sure the output matches the SHA-256 checksum above. Only download ManganAI from this official repository or [manganaiapp.netlify.app](https://manganaiapp.netlify.app/).
+> Compare the output with the official `sha256` digest shown next to `manganai-direct.apk` on [**Releases → Latest**](../../releases/latest) (or in the live release metadata at [manganaiapp.netlify.app](https://manganaiapp.netlify.app/)). Only download ManganAI from this official repository or our official website.
 
 ---
 
 ## Key Features
 
-- **100% On-Device Hardware OCR (~70 ms/page):** Powered by Google ML Kit v2 NPU/GPU text recognition (Latin, Japanese, Korean, Chinese, Devanagari) with automatic Tesseract WASM fallback for 24 source languages. Your pages never leave your device.
-- **24 OCR × 32 Target & UI Languages:** Full 32-language interface and translation support including English, Turkish, Japanese, Korean, Chinese, Spanish, German, French, Arabic, Russian, Indonesian, and more.
+- **100% On-Device Fast Reading (~70 ms/page):** Single-pass hardware-accelerated local text recognition (Latin, Japanese, Korean, Chinese, Devanagari) with automatic local multi-language fallback across 24 source languages. Your pages never leave your device.
+- **24 Source × 32 Target & UI Languages:** Full 32-language interface and translation support including English, Turkish, Japanese, Korean, Chinese, Spanish, German, French, Arabic, Russian, Indonesian, and more.
 - **Local Library & Archive Reader:** Open `CBZ`, `CBR`, `EPUB`, `PDF`, and image folders with zero storage permissions (Android SAF). Export translated chapters as **CBZ, PDF, or PNG**.
 - **Built-In Web Reader & Reading Comfort:** Floating draggable `M` orb, one-tap full chapter translation, **Manual Region Crop (`✂`)**, auto-scroll, and Warm / Night Dim / AMOLED eye-care filters.
-- **Offline & Flexible Translation:** Works offline with downloadable Google ML Kit language packs (~25 ms/page), Smart Waterfall online engines, or your own optional **BYOK AI** key (Gemini, OpenAI, DeepL).
+- **Offline & Flexible Translation:** Works offline with downloadable on-device language packs (~25 ms/page), Smart Auto-Translate, or your own optional **BYOK AI** key (Gemini, OpenAI, DeepL).
+- **Secure In-App Auto-Updater:** Automatically notifies you of new Direct releases and verifies both SHA-256 checksum and release signing certificate before updating — keeping your library, settings, and PRO license intact.
 - **Zero Ads & Privacy-First:** No ad networks, no analytics SDKs, no broad storage permissions, and zero image uploads.
 
 ---
